@@ -33,7 +33,7 @@ You will see the following patterns' examples in here next days ,
 10- Template method <br>
 11- Interpreter <br>
 
-**d-Java E.E Design Patterns** <br>
+**d- Java E.E Design Patterns** <br>
 1-  Business Object <br>
 2-  Intercepting Filter <br>
 3-  Model View Controller <br>
@@ -42,7 +42,7 @@ You will see the following patterns' examples in here next days ,
 6-  Service Locator <br>
 7-  Data Access Object <br>
 
-**e-Other Design Patterns** <br>
+**e- Other Design Patterns** <br>
 1- DataMapper, Request- Response Mapper <br>
 2- Message Channel - Message Router <br>
 3- Active Record <br>
