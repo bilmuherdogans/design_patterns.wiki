@@ -4,17 +4,15 @@ This project was started  to help to the developers who they wanted to learn des
 
 You will see the following patterns' examples in here next days , 
 
------------
+
 **a> creational patterns;**
------------
 1- Singleton 
 2- Factory method - abstract factory
 3- Builder
 4- Prototype
 5- Object pool
------------
+
 **b> structurel pattern**
------------
 1- Bridge
 2- Facade
 3- Composite
