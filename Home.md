@@ -6,19 +6,19 @@ You will see the following patterns' examples in here next days ,
 
 
 **a> creational patterns;**
-1- Singleton 
-2- Factory method - abstract factory
-3- Builder
-4- Prototype
-5- Object pool
+1- Singleton <br>
+2- Factory method - abstract factory <br>
+3- Builder <br>
+4- Prototype <br>
+5- Object pool <br>
 
 **b> structurel pattern**
-1- Bridge
-2- Facade
-3- Composite
-4- Decorator
-5- Proxy (virtual proxy, dynamic proxy, protection proxy , remote proxy)
-6- Flyweight
+1- Bridge <br>
+2- Facade <br>
+3- Composite <br>
+4- Decorator <br>
+5- Proxy (virtual proxy, dynamic proxy, protection proxy , remote proxy) <br>
+6- Flyweight <br>
 
 **c> behavioural patterns**
 1-  Command
