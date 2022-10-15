@@ -12,7 +12,7 @@ You will see the following patterns' examples in here next days ,
 4- Prototype <br>
 5- Object pool <br>
 
-**b> structurel pattern** <br>
+**b> Structurel patterns** <br>
 1- Bridge <br>
 2- Facade <br>
 3- Composite <br>
@@ -20,7 +20,7 @@ You will see the following patterns' examples in here next days ,
 5- Proxy (virtual proxy, dynamic proxy, protection proxy , remote proxy) <br>
 6- Flyweight <br>
 
-**c> behavioural patterns** <br>
+**c> Behavioural patterns** <br>
 1-  Command <br>
 2-  Iterator <br>
 3-  Memento <br>
@@ -33,7 +33,7 @@ You will see the following patterns' examples in here next days ,
 10- Template method <br>
 11- Interpreter <br>
 
-**d> Java E.E Design Pattern** <br>
+**d> Java E.E Design Patterns** <br>
 1-  Business Object <br>
 2-  Intercepting Filter <br>
 3-  Model View Controller <br>
@@ -42,7 +42,7 @@ You will see the following patterns' examples in here next days ,
 6-  Service Locator <br>
 7-  Data Access Object <br>
 
-**e> other design patterns** <br>
+**e> Other Design Patterns** <br>
 1- DataMapper, Request- Response Mapper <br>
 2- Message Channel - Message Router <br>
 3- Active Record <br>
